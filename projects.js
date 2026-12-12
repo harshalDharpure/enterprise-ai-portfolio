@@ -1,0 +1,18 @@
+const projects = [
+  ['BankOS AI','Banking','Coordinate simulated banking workflows with controlled permissions.','Planned'],
+  ['CreditMind','Banking','Explore transparent lending decision support.','Local prototype'],
+  ['FraudGraph','Banking','Investigate suspicious transactions and relationships.','Planned'],
+  ['DocuTrust','Banking','Extract and review information from banking documents.','Planned'],
+  ['OmniBank','Banking','Support multilingual banking conversations.','Planned'],
+  ['CoreBank Nexus','Banking','Connect simulated core banking services reliably.','Planned'],
+  ['InferOS','Platforms','Serve and measure AI models on available infrastructure.','Planned'],
+  ['ModelForge','Platforms','Track datasets, training, evaluations, and releases.','Planned'],
+  ['EvalOps','Platforms','Measure AI quality and identify regressions.','Planned'],
+  ['SentinelAI','Platforms','Assess AI security risks and policy decisions.','Planned'],
+  ['SecureShip AI','Platforms','Support secure, repeatable application delivery.','Planned'],
+  ['QualityGrid','Platforms','Bring functional, security, and AI quality checks together.','Planned'],
+  ['HealthGuard AI','Industry','Research wearable sensor analysis and fall detection.','Planned'],
+  ['FactoryBrain','Industry','Explore equipment telemetry and predictive maintenance.','Planned'],
+  ['EnterpriseMind','Industry','Find enterprise knowledge while respecting permissions.','Planned']
+].map(([name,category,description,status])=>({name,category,description,status}));
+if(typeof module!=='undefined') module.exports=projects;
