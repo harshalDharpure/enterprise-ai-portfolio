@@ -8,7 +8,7 @@ const projects = [
   ['InferOS','Platforms','Serve and measure AI models on available infrastructure.','Planned'],
   ['ModelForge','Platforms','Track datasets, training, evaluations, and releases.','Planned'],
   ['EvalOps','Platforms','Measure AI quality and identify regressions.','Local prototype'],
-  ['SentinelAI','Platforms','Assess AI security risks and policy decisions.','Planned'],
+  ['SentinelAI','Platforms','Assess AI security risks and policy decisions.','Local prototype'],
   ['SecureShip AI','Platforms','Support secure, repeatable application delivery.','Planned'],
   ['QualityGrid','Platforms','Bring functional, security, and AI quality checks together.','Planned'],
   ['HealthGuard AI','Industry','Research wearable sensor analysis and fall detection.','Planned'],
