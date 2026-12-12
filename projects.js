@@ -1,7 +1,7 @@
 const projects = [
   ['BankOS AI','Banking','Coordinate simulated banking workflows with controlled permissions.','Planned'],
   ['CreditMind','Banking','Explore transparent lending decision support.','Local prototype'],
-  ['FraudGraph','Banking','Investigate suspicious transactions and relationships.','Planned'],
+  ['FraudGraph','Banking','Investigate suspicious transactions and relationships.','Local prototype'],
   ['DocuTrust','Banking','Extract and review information from banking documents.','Planned'],
   ['OmniBank','Banking','Support multilingual banking conversations.','Planned'],
   ['CoreBank Nexus','Banking','Connect simulated core banking services reliably.','Planned'],
