@@ -1,6 +1,6 @@
 const projects = [
   ['BankOS AI','Banking','Coordinate simulated banking workflows with controlled permissions.','Planned'],
-  ['CreditMind','Banking','Explore transparent lending decision support.','Local prototype'],
+  ['CreditMind','Banking','Explore transparent lending decision support.','Live prototype'],
   ['FraudGraph','Banking','Investigate suspicious transactions and relationships.','Live prototype'],
   ['DocuTrust','Banking','Extract and review information from banking documents.','Planned'],
   ['OmniBank','Banking','Support multilingual banking conversations.','Planned'],
@@ -14,5 +14,5 @@ const projects = [
   ['HealthGuard AI','Industry','Research wearable sensor analysis and fall detection.','Planned'],
   ['FactoryBrain','Industry','Explore equipment telemetry and predictive maintenance.','Planned'],
   ['EnterpriseMind','Industry','Find enterprise knowledge while respecting permissions.','Planned']
-].map(([name,category,description,status],index)=>({name,category,description,status,repository:['bankos-ai','creditmind','fraudgraph','docutrust','omnibank','corebank-nexus','inferos','modelforge','evalops','sentinel-ai','secureship-ai','qualitygrid','healthguard-ai','factorybrain','enterprisemind'][index],demo:({'FraudGraph':'https://fraudgraph-rho.vercel.app/','EvalOps':'https://evalops-seven.vercel.app/','SentinelAI':'https://sentinel-ai-chi-five.vercel.app/'})[name]||null}));
+].map(([name,category,description,status],index)=>({name,category,description,status,repository:['bankos-ai','creditmind','fraudgraph','docutrust','omnibank','corebank-nexus','inferos','modelforge','evalops','sentinel-ai','secureship-ai','qualitygrid','healthguard-ai','factorybrain','enterprisemind'][index],demo:({'CreditMind':'https://creditmind-chi.vercel.app/','FraudGraph':'https://fraudgraph-rho.vercel.app/','EvalOps':'https://evalops-seven.vercel.app/','SentinelAI':'https://sentinel-ai-chi-five.vercel.app/'})[name]||null}));
 if(typeof module!=='undefined') module.exports=projects;
