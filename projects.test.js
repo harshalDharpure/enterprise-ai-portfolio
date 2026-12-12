@@ -1,2 +1,2 @@
 const test=require('node:test');const assert=require('node:assert/strict');const projects=require('./projects.js');
-test('catalog contains distinct projects and honest statuses',()=>{assert.equal(projects.length,15);assert.equal(new Set(projects.map(p=>p.name)).size,15);assert.equal(projects.filter(p=>p.status==='Local prototype').length,2);assert.ok(projects.every(p=>['Planned','Local prototype'].includes(p.status)))});
+test('catalog contains distinct projects and honest statuses',()=>{assert.equal(projects.length,15);assert.equal(new Set(projects.map(p=>p.name)).size,15);assert.equal(projects.filter(p=>p.status==='Local prototype').length,3);assert.ok(projects.every(p=>['Planned','Local prototype'].includes(p.status)))});

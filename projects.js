@@ -7,7 +7,7 @@ const projects = [
   ['CoreBank Nexus','Banking','Connect simulated core banking services reliably.','Planned'],
   ['InferOS','Platforms','Serve and measure AI models on available infrastructure.','Planned'],
   ['ModelForge','Platforms','Track datasets, training, evaluations, and releases.','Planned'],
-  ['EvalOps','Platforms','Measure AI quality and identify regressions.','Planned'],
+  ['EvalOps','Platforms','Measure AI quality and identify regressions.','Local prototype'],
   ['SentinelAI','Platforms','Assess AI security risks and policy decisions.','Planned'],
   ['SecureShip AI','Platforms','Support secure, repeatable application delivery.','Planned'],
   ['QualityGrid','Platforms','Bring functional, security, and AI quality checks together.','Planned'],
