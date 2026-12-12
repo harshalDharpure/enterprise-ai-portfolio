@@ -13,6 +13,6 @@ const projects = [
   ['QualityGrid','Platforms','Bring functional, security, and AI quality checks together.','Planned'],
   ['HealthGuard AI','Industry','Research wearable sensor analysis and fall detection.','Planned'],
   ['FactoryBrain','Industry','Explore equipment telemetry and predictive maintenance.','Planned'],
-  ['EnterpriseMind','Industry','Find enterprise knowledge while respecting permissions.','Planned']
-].map(([name,category,description,status],index)=>({name,category,description,status,repository:['bankos-ai','creditmind','fraudgraph','docutrust','omnibank','corebank-nexus','inferos','modelforge','evalops','sentinel-ai','secureship-ai','qualitygrid','healthguard-ai','factorybrain','enterprisemind'][index],demo:({'CreditMind':'https://creditmind-chi.vercel.app/','FraudGraph':'https://fraudgraph-rho.vercel.app/','EvalOps':'https://evalops-seven.vercel.app/','SentinelAI':'https://sentinel-ai-chi-five.vercel.app/'})[name]||null}));
+  ['EnterpriseMind','Industry','Explore search over fictional workplace documents.','Live prototype']
+].map(([name,category,description,status],index)=>({name,category,description,status,repository:['bankos-ai','creditmind','fraudgraph','docutrust','omnibank','corebank-nexus','inferos','modelforge','evalops','sentinel-ai','secureship-ai','qualitygrid','healthguard-ai','factorybrain','enterprisemind'][index],demo:({'CreditMind':'https://creditmind-chi.vercel.app/','FraudGraph':'https://fraudgraph-rho.vercel.app/','EvalOps':'https://evalops-seven.vercel.app/','SentinelAI':'https://sentinel-ai-chi-five.vercel.app/','EnterpriseMind':'https://enterprisemind-rho.vercel.app/'})[name]||null}));
 if(typeof module!=='undefined') module.exports=projects;
