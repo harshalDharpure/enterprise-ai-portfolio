@@ -6,6 +6,8 @@ An interactive portfolio of 15 independently hosted AI engineering demonstration
 
 Start with [CreditRisk AI](https://creditmind-chi.vercel.app/) for a synthetic model experiment, [FraudWatch AI](https://fraudgraph-rho.vercel.app/) for a transaction replay, or [EvalGuard AI](https://evalops-seven.vercel.app/) for an evaluation gate. Each project page links to its repository.
 
+The collection can be searched, filtered by domain, and sorted. Expand a project's preview to see what to try, how it works, and its limitations before opening the demo.
+
 These are interview prototypes, not complete enterprise products. Some are simulations or predefined scenarios. Demo links are maintained manually and do not represent continuous health monitoring or production readiness.
 
 Run `python -m http.server 8000 --bind 127.0.0.1` in this directory and open http://127.0.0.1:8000. Run the catalog checks with `node --test`. There is no build step or dependency installation. Deploy this directory as a static site; update links and statuses only when supported by evidence.

@@ -20,7 +20,9 @@
   <meta name="twitter:description" content="Explore 15 interactive AI engineering prototypes.">
   <title>Harshal | AI Engineering Portfolio</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="collection.css">
   <script defer src="projects.js"></script>
+  <script defer src="details.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -48,9 +50,18 @@
     <section class="metrics" aria-label="Portfolio overview">
       <div><strong>15</strong><span>interactive prototypes</span></div><div><strong>03</strong><span>areas to explore</span></div><div><strong>01</strong><span>connected portfolio</span></div><p>Ideas you can click through.<br><b>Every project has a story.</b></p>
     </section>
+    <section class="featured" aria-labelledby="featured-heading">
+      <div class="featured-heading"><div><p class="eyebrow">A PLACE TO START <span class="line"></span></p><h2 id="featured-heading">A closer look at <em>the work.</em></h2></div><a class="text-link" href="#projects">See all projects <span aria-hidden="true">↗</span></a></div>
+      <div class="featured-grid">
+        <a class="feature-card feature-credit" href="https://creditmind-chi.vercel.app/"><div class="feature-top"><span>01 / FINANCIAL INTELLIGENCE</span><span aria-hidden="true">↗</span></div><div class="feature-visual visual-credit" aria-hidden="true"><i></i><i></i><i></i><i></i><span>MODEL<br>EXPLORER</span></div><div class="feature-copy"><p>CreditRisk AI</p><h3>Explore a lending model.</h3><span>Compare fictional profiles with an explainable synthetic model.</span></div></a>
+        <a class="feature-card feature-fraud" href="https://fraudgraph-rho.vercel.app/"><div class="feature-top"><span>02 / INVESTIGATION</span><span aria-hidden="true">↗</span></div><div class="feature-visual visual-fraud" aria-hidden="true"><svg viewBox="0 0 220 110"><path d="M35 27 L105 61 L180 25 M35 27 L42 87 L105 61 L178 88 L180 25"/><circle cx="35" cy="27" r="13"/><circle cx="105" cy="61" r="16"/><circle cx="180" cy="25" r="12"/><circle cx="42" cy="87" r="8"/><circle cx="178" cy="88" r="9"/></svg></div><div class="feature-copy"><p>FraudWatch AI</p><h3>Follow the evidence.</h3><span>Replay transactions and inspect the rules behind each alert.</span></div></a>
+        <a class="feature-card feature-eval" href="https://evalops-seven.vercel.app/"><div class="feature-top"><span>03 / AI QUALITY</span><span aria-hidden="true">↗</span></div><div class="feature-visual visual-eval" aria-hidden="true"><div><i>✓</i><b></b><span>PASS</span></div><div><i>✓</i><b></b><span>PASS</span></div><div><i>!</i><b></b><span>REVIEW</span></div></div><div class="feature-copy"><p>EvalGuard AI</p><h3>See a quality gate.</h3><span>Run a baseline, introduce a regression, and inspect the result.</span></div></a>
+      </div>
+      <p class="feature-note">Illustrations are conceptual. Each link opens an interactive prototype using synthetic data or predefined scenarios.</p>
+    </section>
     <section id="projects" class="section projects-section">
       <div class="section-head"><div><p class="eyebrow">THE COLLECTION <span class="line"></span></p><h2>Explore the <em>work.</em></h2></div><p>Fifteen perspectives on building useful, understandable AI systems. Pick an area or find a project by name.</p></div>
-      <div class="project-controls"><div class="filters" role="group" aria-label="Filter projects"><button class="active" data-filter="All" aria-pressed="true">All projects <span>15</span></button><button data-filter="Banking" aria-pressed="false">Banking</button><button data-filter="Platforms" aria-pressed="false">AI platforms</button><button data-filter="Industry" aria-pressed="false">Industry</button></div><label class="search"><span aria-hidden="true">⌕</span><span class="sr-only">Search projects</span><input id="project-search" type="search" placeholder="Find a project"></label></div>
+      <div class="project-controls"><div class="filters" role="group" aria-label="Filter projects"><button class="active" data-filter="All" aria-pressed="true">All projects <span>15</span></button><button data-filter="Banking" aria-pressed="false">Banking</button><button data-filter="Platforms" aria-pressed="false">AI platforms</button><button data-filter="Industry" aria-pressed="false">Industry</button></div><div class="control-fields"><label class="search"><span aria-hidden="true">⌕</span><span class="sr-only">Search projects</span><input id="project-search" type="search" placeholder="Find a project"></label><label class="sort"><span class="sr-only">Sort projects</span><select id="project-sort"><option value="default">Original order</option><option value="name">Name A–Z</option><option value="category">Category</option></select></label></div></div>
       <p class="results-label" id="result-count" aria-live="polite"></p><div id="project-grid" class="grid"></div>
     </section>
     <section id="approach" class="section approach"><div class="approach-intro"><p class="eyebrow">THE APPROACH <span class="line"></span></p><h2>Good ideas deserve <em>thoughtful engineering.</em></h2><p>Models are one piece of the picture. The most useful systems are understandable, measurable, and designed around the people who use them.</p><a class="text-link" href="https://github.com/harshalDharpure">See the work on GitHub <span aria-hidden="true">↗</span></a></div><div class="principles"><div><span class="principle-icon">✳</span><div><h3>Start with the real problem</h3><p>Understand the workflow before deciding which technology belongs in it.</p></div></div><div><span class="principle-icon peach">◈</span><div><h3>Make the evidence visible</h3><p>Show what was tested, what was simulated, and where the limits are.</p></div></div><div><span class="principle-icon lavender">⌘</span><div><h3>Keep people in control</h3><p>Design for clear decisions, responsible access, and human review.</p></div></div></div></section>
