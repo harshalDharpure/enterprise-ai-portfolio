@@ -25,7 +25,9 @@ function render() {
     const card = document.createElement('article'); card.className = 'card';
     const top = document.createElement('div'); top.className = 'card-top';
     const icon = document.createElement('span'); icon.className = 'card-icon'; icon.setAttribute('aria-hidden', 'true');
-    icon.textContent = project.category === 'Banking' ? '◈' : project.category === 'Platforms' ? '⌘' : '✳';
+    const pictogram = document.createElement('i');
+    pictogram.className = 'fi ' + (project.category === 'Banking' ? 'fi-rr-bank' : project.category === 'Platforms' ? 'fi-rr-apps' : 'fi-rr-chart-histogram');
+    icon.append(pictogram);
     const category = document.createElement('span'); category.className = 'category'; category.textContent = project.category;
     top.append(icon, category);
     const nameParts = project.name.split(' — ');
