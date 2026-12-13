@@ -3,6 +3,13 @@ const search = document.querySelector('#project-search');
 const sort = document.querySelector('#project-sort');
 const resultCount = document.querySelector('#result-count');
 let selectedFilter = 'All';
+const projectIcons = {
+  'bankos-ai': 'workflow', 'creditmind': 'chart-histogram', 'fraudgraph': 'search',
+  'docutrust': 'document', 'omnibank': 'comments', 'corebank-nexus': 'refresh',
+  'inferos': 'route', 'modelforge': 'settings', 'evalops': 'check-circle',
+  'sentinel-ai': 'shield', 'secureship-ai': 'rocket', 'qualitygrid': 'clipboard-check',
+  'healthguard-ai': 'heart-rate', 'factorybrain': 'settings', 'enterprisemind': 'search-alt'
+};
 
 function render() {
   const query = search.value.trim().toLocaleLowerCase();
@@ -26,7 +33,7 @@ function render() {
     const top = document.createElement('div'); top.className = 'card-top';
     const icon = document.createElement('span'); icon.className = 'card-icon'; icon.setAttribute('aria-hidden', 'true');
     const pictogram = document.createElement('i');
-    pictogram.className = 'fi ' + (project.category === 'Banking' ? 'fi-rr-bank' : project.category === 'Platforms' ? 'fi-rr-apps' : 'fi-rr-chart-histogram');
+    pictogram.className = 'fi fi-rr-' + (projectIcons[project.repository] || 'apps');
     icon.append(pictogram);
     const category = document.createElement('span'); category.className = 'category'; category.textContent = project.category;
     top.append(icon, category);
