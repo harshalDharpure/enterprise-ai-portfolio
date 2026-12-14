@@ -6,7 +6,7 @@ let selectedFilter = 'All';
 const projectIcons = {
   'bankos-ai': 'workflow', 'creditmind': 'chart-histogram', 'fraudgraph': 'search',
   'docutrust': 'document', 'omnibank': 'comments', 'corebank-nexus': 'refresh',
-  'inferos': 'route', 'modelforge': 'settings', 'evalops': 'check-circle',
+  'ModelRouteAI': 'route', 'modelforge': 'settings', 'evalops': 'check-circle',
   'sentinel-ai': 'shield', 'secureship-ai': 'rocket', 'qualitygrid': 'clipboard-check',
   'healthguard-ai': 'heart-rate', 'factorybrain': 'settings', 'enterprisemind': 'search-alt'
 };

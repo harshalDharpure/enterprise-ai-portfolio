@@ -27,7 +27,7 @@ The portfolio is live. Individual project repositories may be prototypes or plan
 - [DocuExtract AI — Document Field Extraction](https://github.com/harshalDharpure/docutrust)
 - [BankAssist AI — Banking FAQ & Support](https://github.com/harshalDharpure/omnibank)
 - [BankConnect AI — Transfer Recovery Simulator](https://github.com/harshalDharpure/corebank-nexus)
-- [ModelRoute AI — Inference Routing Simulator](https://github.com/harshalDharpure/inferos)
+- [ModelRoute AI — Inference Routing Simulator](https://github.com/harshalDharpure/ModelRouteAI)
 - [ModelTrain AI — Model Training Playground](https://github.com/harshalDharpure/modelforge)
 - [EvalGuard AI — Response Evaluation](https://github.com/harshalDharpure/evalops)
 - [PromptShield AI — AI Security Checks](https://github.com/harshalDharpure/sentinel-ai)
